@@ -1,7 +1,7 @@
 const official_url: string = "https://ziglang.org/download/"
 
 def main [
-    --version: string = "0.15.1", 
+    --version: string = "0.17.1", 
     --base_url: string = $official_url
 ] {
     mut server_url = $base_url
